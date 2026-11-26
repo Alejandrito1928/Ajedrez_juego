@@ -1,0 +1,28 @@
+# Ejecutables y objetos compilados
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# Carpetas de compilacion
+build/
+bin/
+Debug/
+Release/
+x64/
+
+# Configuracion local de editores / IDEs
+.vscode/
+.idea/
+*.sln
+*.vcxproj*
+
+# Archivos comprimidos y del sistema
+*.rar
+*.zip
+*.7z
+.DS_Store
+Thumbs.db
