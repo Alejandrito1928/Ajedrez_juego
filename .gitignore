@@ -26,3 +26,6 @@ x64/
 *.7z
 .DS_Store
 Thumbs.db
+local_data/
+GEMINI.md
+AGENTS.md
